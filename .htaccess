@@ -1,0 +1,15 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_authz_core.c>
+    <FilesMatch "\.(?:sql|log|md)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Block direct web access to source, configuration, SQL, scripts and local storage.
+    # The root index.php redirects to public/ so relative assets always resolve correctly.
+    RewriteRule ^(app|config|database|storage|scripts)(/|$) - [F,L]
+</IfModule>

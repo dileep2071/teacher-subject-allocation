@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Page not found'; require APP_PATH . '/Views/layout/header.php'; ?>
+<div class="shell page-main"><section class="card empty-state" style="max-width:650px;margin:40px auto"><div class="empty-icon">404</div><h1 style="font-size:2rem">We couldn’t find that academic record.</h1><p>The page may have moved, the link may be incomplete, or you may not have access to this record.</p><div class="heading-actions" style="justify-content:center"><a class="button button-primary" href="<?= e(url('home')) ?>">Go to home</a><a class="button button-secondary" href="<?= e(url('contact')) ?>">Contact support</a></div></section></div>
+<?php require APP_PATH . '/Views/layout/footer.php'; ?>

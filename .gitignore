@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+storage/logs/*.log
+storage/sessions/sess_*
+storage/uploads/avatars/*
+!storage/uploads/avatars/.gitkeep

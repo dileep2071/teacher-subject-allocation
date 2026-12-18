@@ -1,0 +1,10 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Application routes use index.php?r=... and work without rewrite rules.
+# Keep this directory as the web document root in production.
+<IfModule mod_authz_core.c>
+    <FilesMatch "\.(?:sql|log|md)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>

@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Access denied'; require APP_PATH . '/Views/layout/header.php'; ?>
+<div class="shell page-main"><section class="card empty-state" style="max-width:650px;margin:40px auto"><div class="empty-icon">403</div><h1 style="font-size:2rem">This workspace is not available for your role.</h1><p>Your account is signed in, but it does not have permission to open this page. Teacher and administrator records are kept separate.</p><a class="button button-primary" href="<?= e(url(Auth::isAdmin() ? 'admin-dashboard' : 'dashboard')) ?>">Return to my dashboard</a></section></div>
+<?php require APP_PATH . '/Views/layout/footer.php'; ?>

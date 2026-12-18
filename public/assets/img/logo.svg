@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">AllocEdu allocation and book logo</title>
+<rect width="64" height="64" rx="18" fill="#4f46e5"/>
+<path d="M14 17c7-3 13-2 18 2 5-4 11-5 18-2v31c-7-3-13-2-18 2-5-4-11-5-18-2V17z" fill="#e0e7ff"/>
+<path d="M32 19v31" stroke="#4f46e5" stroke-width="3"/>
+<circle cx="23" cy="27" r="4" fill="#fbbf24"/><circle cx="41" cy="27" r="4" fill="#818cf8"/>
+<path d="M23 36v5m18-5v5M23 31l18 10M41 31L23 41" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
